@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Jsonpage is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://jsonpage.com/en/
+Jsonpage provides APIs to verify company information across 14 European countries, offering endpoints for SIREN, SIRET, VAT number, IBAN, KYB, EORI checks and company monitoring. The service targets accounting firms, e‑commerce platforms and invoicing software, delivering up‑to‑date company records, tax identifiers and compliance data via a REST API. It includes pricing details, integration guides for WooCommerce, Shopify, PrestaShop and automation tools, and offers a free tier for trial access.
+
+**Areas:** Company · API · Finance · Data · Verification
+
+## Jsonpage on APIs.io
+
+Everything profiled for Jsonpage is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/jsonpage-com/](https://apis.io/providers/jsonpage-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Jsonpage API](https://apis.io/apis/jsonpage-com/jsonpage-api/) — Company data API providing SIREN, SIRET, VAT, IBAN, KYB, EORI checks and monitoring across 14 European countries.
+- [Jsonpage API API](https://apis.io/apis/jsonpage-com/jsonpage-api-api/) — Company data API. It serves 14 countries (FR, BE, CH, GB, NO, FI, LV, IE, SE, EE, LT, AU, SG, JP) with one format, completes and checks form input…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EORICheck](https://apis.io/schemas/jsonpage-com/jsonpage-com-eoricheck/)
+- [IBANCheck](https://apis.io/schemas/jsonpage-com/jsonpage-com-ibancheck/)
+- [KYBReport](https://apis.io/schemas/jsonpage-com/jsonpage-com-kybreport/)
+- [Suggestion](https://apis.io/schemas/jsonpage-com/jsonpage-com-suggestion/)
+- [V2Company](https://apis.io/schemas/jsonpage-com/jsonpage-com-v2-company/)
+- [Validation](https://apis.io/schemas/jsonpage-com/jsonpage-com-validation/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Jsonpage Com Context](https://apis.io/jsonld/jsonpage-com/jsonpage-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Jsonpage API Rules](https://apis.io/rules/jsonpage-com/jsonpage-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Jsonpage Authentication](https://apis.io/security/jsonpage-com/jsonpage-com-authentication/)
+- [Jsonpage Domain Security](https://apis.io/security/jsonpage-com/jsonpage-com-domain-security/)
+- [Jsonpage Vulnerability Disclosure](https://apis.io/security/jsonpage-com/jsonpage-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Jsonpage Plans Pricing](https://apis.io/plans/jsonpage-com/jsonpage-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://jsonpage.com/en/)
+- [Documentation](https://jsonpage.com/en/docs)
+- [Pricing](https://jsonpage.com/en/pricing)
+- [Terms of service](https://jsonpage.com/en/terms)
+- [Privacy policy](https://jsonpage.com/en/privacy)
+- [GitHub](https://github.com/jsonpage)
+
+## API Evangelist rating
+
+**Kin Score 51.3** — developing · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 60.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 48.5 |
+
+**Agent readiness 18.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/jsonpage-com/](https://apis.io/providers/jsonpage-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Jsonpage: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/jsonpage-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
