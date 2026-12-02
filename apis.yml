@@ -1,0 +1,27 @@
+aid: jsonpage-com
+name: Jsonpage
+description: 'Jsonpage is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/jsonpage-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-02'
+modified: '2026-12-02'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://jsonpage.com/en/
+- type: Documentation
+  url: https://jsonpage.com/en/docs
+x-submission-notes: Jsonpage company data API for 14 countries (SIREN/SIRET/VAT)
+x-submission-probe: ROOT 200 41842B; NONSENSE 404 20628B; DOCS 200 223573B
